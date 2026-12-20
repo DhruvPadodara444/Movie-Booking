@@ -3,9 +3,11 @@ import { bookingsPageStyles, formatTime, formatDuration } from '../assets/dummyS
 import QRCode from 'qrcode'
 import axios from 'axios'
 import { useNavigate } from 'react-router-dom'
-import { Film, Clock, MapPin, QrCode, ChevronDown } from 'lucide-react'
+import { Film, Clock, MapPin, QrCode, ChevronDown, X } from 'lucide-react'
 
-const API_BASE = 'http://localhost:5000'
+// const API_BASE = 'http://localhost:5000'
+
+const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
 
 function getStoredToken() {
   return (
