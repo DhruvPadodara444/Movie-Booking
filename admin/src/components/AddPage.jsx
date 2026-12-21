@@ -4,7 +4,10 @@ import axios from 'axios'
 import { toast, ToastContainer } from 'react-toastify'
 import { Clock, Film, Image as ImageIcon, Play, Star, Plus, X, Upload, Users } from 'lucide-react'
 
-const API_HOST = 'http://localhost:5000'
+// const API_HOST = 'http://localhost:5000'
+
+
+const API_HOST = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000'
 
 const AddPage = () => {
 
@@ -920,7 +923,7 @@ const AddPage = () => {
                                                         }
                                                         className={addMoviePageStyles.slotInput}
                                                     />
-                                                    <select
+                                                    {/* <select
                                                         value={slot.ampm}
                                                         onChange={(e) =>
                                                             updateSlot(slot.id, "ampm", e.target.value)
@@ -929,7 +932,7 @@ const AddPage = () => {
                                                     >
                                                         <option>AM</option>
                                                         <option>PM</option>
-                                                    </select>
+                                                    </select> */}
                                                 </div>
                                                 <div>
                                                     <button
