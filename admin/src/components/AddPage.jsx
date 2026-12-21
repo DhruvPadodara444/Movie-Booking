@@ -4,7 +4,6 @@ import axios from 'axios'
 import { toast, ToastContainer } from 'react-toastify'
 import { Clock, Film, Image as ImageIcon, Play, Star, Plus, X, Upload, Users } from 'lucide-react'
 
-// const API_HOST = 'http://localhost:5000'
 
 
 const API_HOST = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000'

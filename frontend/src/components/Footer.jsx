@@ -112,7 +112,7 @@ const Footer = () => {
                     <div>
                         <h3 className={footerStyles.sectionHeader}>
                             <div className={footerStyles.sectionDot}/>
-                            Expore
+                            Explore
                         </h3>
                         <ul className={footerStyles.linksList}>
                             {links.map((link) => (

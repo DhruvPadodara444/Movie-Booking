@@ -3,8 +3,6 @@ import { trailersCSS, trailersStyles } from "../assets/dummyStyles";
 import { Calendar, ChevronLeft, ChevronRight, Clapperboard, Clock, Play, X } from 'lucide-react'
 
 
-// const API_BASE = 'http://localhost:5000'
-
 const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
 
 

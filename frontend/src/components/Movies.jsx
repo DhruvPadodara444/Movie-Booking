@@ -1,10 +1,8 @@
 import React, { useEffect, useState } from 'react'
 import { moviesStyles } from '../assets/dummyStyles'
-// import movies from '../assets/dummymoviedata'
 import { Ticket } from "lucide-react";
 import { Link } from 'react-router-dom'
 
-// const API_BASE = 'http://localhost:5000'
 
 const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
 

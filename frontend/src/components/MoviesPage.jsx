@@ -1,10 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { moviesPageStyles } from '../assets/dummyStyles'
-import MOVIES from '../assets/dummymdata'
 import { Link } from 'react-router-dom'
 
-
-// const API_BASE = 'http://localhost:5000'
 
 const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
 

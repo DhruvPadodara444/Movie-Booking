@@ -2,8 +2,6 @@ import User from "../models/userModel.js";
 import bcrypt from 'bcryptjs'
 import jwt from 'jsonwebtoken'
 
-// const JWT_SECRET = 'your_jwt_secret_here'
-
 
 const JWT_SECRET = process.env.JWT_SECRET;
 const TOKEN_EXPIRES_IN = '24h'

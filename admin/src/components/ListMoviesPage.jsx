@@ -3,7 +3,6 @@ import { styles5, customStyles } from '../assets/dummyStyles'
 import axios from 'axios'
 import { Calendar, Film, Play as PlayIcon, Star, Ticket, Search, X, Clock, Play } from 'lucide-react';
 
-// const API_BASE = 'http://localhost:5000'
 
 const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000'
 
